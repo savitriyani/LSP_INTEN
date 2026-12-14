@@ -1,0 +1,29 @@
+{
+  "name": "lsp-inten-digital-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website and admin platform for LSP INTEN",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "setup": "node scripts/setup.js",
+    "check": "node --check server.js && node --check scripts/setup.js && node --check src/db.js && node --check src/seed.js && node --check src/crypto.js && node --check src/mailer.js && node --check src/session-store.js && node --check public/assets/js/site.js && node --check public/assets/js/apply.js && node --check public/assets/js/schemes.js && node --check public/assets/js/tuk.js && node --check public/assets/js/assessors.js && node --check public/assets/js/articles.js && node --check public/assets/js/login.js && node --check public/assets/js/document-print.js && node --check public/admin/admin.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^13.2.0",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "morgan": "^1.10.0",
+    "multer": "^2.0.2",
+    "nodemailer": "^6.10.0",
+    "express-session": "^1.18.1"
+  }
+}
